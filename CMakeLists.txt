@@ -62,13 +62,13 @@ set (CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR})
 # set version of the project
 set(LIBYANG_MAJOR_VERSION 6)
 set(LIBYANG_MINOR_VERSION 4)
-set(LIBYANG_MICRO_VERSION 42)
+set(LIBYANG_MICRO_VERSION 46)
 set(LIBYANG_VERSION ${LIBYANG_MAJOR_VERSION}.${LIBYANG_MINOR_VERSION}.${LIBYANG_MICRO_VERSION})
 
 # set version of the library
 set(LIBYANG_MAJOR_SOVERSION 5)
 set(LIBYANG_MINOR_SOVERSION 13)
-set(LIBYANG_MICRO_SOVERSION 13)
+set(LIBYANG_MICRO_SOVERSION 17)
 set(LIBYANG_SOVERSION_FULL ${LIBYANG_MAJOR_SOVERSION}.${LIBYANG_MINOR_SOVERSION}.${LIBYANG_MICRO_SOVERSION})
 set(LIBYANG_SOVERSION ${LIBYANG_MAJOR_SOVERSION})
 
@@ -215,6 +215,7 @@ set(internal_headers
     src/path.h
     src/plugins_internal.h
     src/printer_internal.h
+    src/printer_context.h
     src/schema_compile.h
     src/schema_compile_amend.h
     src/schema_compile_node.h
